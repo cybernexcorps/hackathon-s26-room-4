@@ -1,0 +1,84 @@
+{
+ "taken_at": "2026-08-29T14:20:00",
+ "source": "napolke.ru",
+ "source_status": "ok",
+ "note": "живой парсинг napolke.ru (B2B-маркетплейс, несколько продавцов на товар): цена из window.__INITIAL_STATE__ → searchResult.price, продавец — offer_with_min_price.supplier_display_name; НДС не указан",
+ "items": {
+  "muka-pizza-00-25kg": {
+   "shop": "TuttoFood_Pro",
+   "title": "Мука CAPUTO Saccorosso 25 кг (аналог типа 00, не Molino Grassi)",
+   "price": 5976.81,
+   "currency": "RUB",
+   "price_status": "listed",
+   "in_stock": true,
+   "url": "https://napolke.ru/product/muka_caputo_saccorosso_iz_myagkix_sortov_psheniczy_25_kg_bumazhnaya_upakovka-2f604b7c-0edb-4935-a119-297193e84cd8",
+   "note": "другой бренд"
+  },
+  "maslo-rast-5l": {
+   "shop": "ОпенТрейдГрупп",
+   "title": "Масло Слобода подсолнечное рафинированное 5 л ПЭТ",
+   "price": 901.73,
+   "currency": "RUB",
+   "price_status": "listed",
+   "in_stock": true,
+   "url": "https://napolke.ru/product/maslo_sloboda_podsolnechnoe_rafinirovannoe_5_l_pe_t-0421ee59-632f-4da9-b78b-b10eec54e960"
+  },
+  "maslo-oliv-ev-1l": {
+   "shop": "ОпенТрейдГрупп",
+   "title": "Масло оливковое Borges Extra Virgin 1 л стекло",
+   "price": 1127.56,
+   "currency": "RUB",
+   "price_status": "listed",
+   "in_stock": true,
+   "url": "https://napolke.ru/product/maslo_olivkovoe_borges_extra_virgin_1_l_steklo-fbba24e6-9e0b-46d6-90bf-071fb7ed1039",
+   "note": "минимальное из 2 предложений"
+  },
+  "maslo-oliv-ev-5l": {
+   "shop": "TuttoFood_Pro",
+   "title": "Масло оливковое Santangelo Extra Virgin 5 л ж/б",
+   "price": 6657.15,
+   "currency": "RUB",
+   "price_status": "listed",
+   "in_stock": true,
+   "url": "https://napolke.ru/product/maslo_olivkovoe_santangelo_extra_virgin_nerafinirovannoe_5_l_zh_b-ea605fbe-14c6-4570-9ed0-cf90cd9bc7cf"
+  },
+  "maslo-friture-10l": {
+   "shop": "Айсберг МСК",
+   "title": "Масло фритюрное Gaspar Food Master 10 л ПЭТ",
+   "price": 1705.0,
+   "currency": "RUB",
+   "price_status": "listed",
+   "in_stock": true,
+   "url": "https://napolke.ru/product/maslo_frityurnoe_gaspar_food_master_10_l_pe_t-fcc26371-1036-4e75-b7e2-a85012078eb5"
+  },
+  "pasta-casarecce-500g": {
+   "shop": "TuttoFood_Pro",
+   "title": "De Cecco №88 Casarecce 500 г",
+   "price": 259.17,
+   "currency": "RUB",
+   "price_status": "listed",
+   "in_stock": true,
+   "url": "https://napolke.ru/product/makaronny_e_izdeliya_dececco_88_casareccia_kazarechcha_500_gr_flou_pak-d6322102-43f5-464a-acba-c999c9bb115f",
+   "note": "минимальное из 2 предложений"
+  },
+  "pasta-linguine-500g": {
+   "shop": "ОпенТрейдГрупп",
+   "title": "De Cecco Linguine №7 500 г",
+   "price": 244.11,
+   "currency": "RUB",
+   "price_status": "listed",
+   "in_stock": true,
+   "url": "https://napolke.ru/product/makaronny_e_izdeliya_spagetti_de_cecco_linguine_7_500_gr_flou_pak-1741f58c-1239-4a40-a91a-0542fbd78877",
+   "note": "минимальное из 3 предложений"
+  },
+  "pasta-rigatoni-500g": {
+   "shop": "TuttoFood_Pro",
+   "title": "Granoro Dedicato Rigatoni №183 500 г",
+   "price": 220.89,
+   "currency": "RUB",
+   "price_status": "listed",
+   "in_stock": true,
+   "url": "https://napolke.ru/product/makarony_granoro_dedicato_rigatoni_183_500_gr_flou_pak-ca001406-1cc0-4bfa-bf3b-742d8900c54f"
+  }
+ }
+}

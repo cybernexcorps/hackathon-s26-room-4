@@ -1,0 +1,81 @@
+{
+ "taken_at": "2026-08-29T14:20:00",
+ "source": "profood-horeca.ru",
+ "source_status": "ok",
+ "note": "открытый прайс PROFOOD HoReCa (XLSX «Прайс ПРОФУД МАЙ» на Яндекс.Диске, лист «Прайс», 396 строк), разобран openpyxl; прайс датирован маем — цена может быть устаревшей",
+ "items": {
+  "maslo-rast-5l": {
+   "shop": "PROFOOD HoReCa",
+   "title": "Масло подсолнечное раф. дезод. EFKO Food Professional вымороженное 5 л",
+   "price": 669.5,
+   "currency": "RUB",
+   "price_status": "listed",
+   "in_stock": true,
+   "url": "https://disk.yandex.ru/i/L67_huRhm6t2Pw",
+   "note": "строка 22 прайса, ед. шт"
+  },
+  "maslo-oliv-ev-1l": {
+   "shop": "PROFOOD HoReCa",
+   "title": "Масло оливковое Extra Virgin 1 л — «под заказ»",
+   "price": null,
+   "currency": "RUB",
+   "price_status": "on_request",
+   "in_stock": false,
+   "url": "https://disk.yandex.ru/i/L67_huRhm6t2Pw"
+  },
+  "muka-pizza-00-25kg": {
+   "shop": "PROFOOD HoReCa",
+   "title": "нет в прайсе в нужной фасовке",
+   "price": null,
+   "currency": "RUB",
+   "price_status": "unknown",
+   "in_stock": false,
+   "url": "https://disk.yandex.ru/i/L67_huRhm6t2Pw"
+  },
+  "maslo-oliv-ev-5l": {
+   "shop": "PROFOOD HoReCa",
+   "title": "нет в прайсе в нужной фасовке",
+   "price": null,
+   "currency": "RUB",
+   "price_status": "unknown",
+   "in_stock": false,
+   "url": "https://disk.yandex.ru/i/L67_huRhm6t2Pw"
+  },
+  "maslo-friture-10l": {
+   "shop": "PROFOOD HoReCa",
+   "title": "нет в прайсе в нужной фасовке",
+   "price": null,
+   "currency": "RUB",
+   "price_status": "unknown",
+   "in_stock": false,
+   "url": "https://disk.yandex.ru/i/L67_huRhm6t2Pw"
+  },
+  "pasta-casarecce-500g": {
+   "shop": "PROFOOD HoReCa",
+   "title": "нет в прайсе в нужной фасовке",
+   "price": null,
+   "currency": "RUB",
+   "price_status": "unknown",
+   "in_stock": false,
+   "url": "https://disk.yandex.ru/i/L67_huRhm6t2Pw"
+  },
+  "pasta-linguine-500g": {
+   "shop": "PROFOOD HoReCa",
+   "title": "нет в прайсе в нужной фасовке",
+   "price": null,
+   "currency": "RUB",
+   "price_status": "unknown",
+   "in_stock": false,
+   "url": "https://disk.yandex.ru/i/L67_huRhm6t2Pw"
+  },
+  "pasta-rigatoni-500g": {
+   "shop": "PROFOOD HoReCa",
+   "title": "нет в прайсе в нужной фасовке",
+   "price": null,
+   "currency": "RUB",
+   "price_status": "unknown",
+   "in_stock": false,
+   "url": "https://disk.yandex.ru/i/L67_huRhm6t2Pw"
+  }
+ }
+}
